@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0b1f4d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <polygon points="911.4,677.4 677.4,911.4 346.6,911.4 112.6,677.4 112.6,346.6 346.6,112.6 677.4,112.6 911.4,346.6" fill="#dc2626"/>
+  <polygon points="873.4,661.7 661.7,873.4 362.3,873.4 150.6,661.7 150.6,362.3 362.3,150.6 661.7,150.6 873.4,362.3" fill="none" stroke="#ffffff" stroke-width="25.6"/>
+  <g fill="none" stroke="#ffffff" stroke-width="61.5" stroke-linecap="round">
+    <path d="M424.5 584.2 A123.8 123.8 0 0 1 599.5 584.2"/>
+    <path d="M351.6 511.3 A226.8 226.8 0 0 1 672.4 511.3"/>
+    <path d="M279.3 439.1 A329.1 329.1 0 0 1 744.7 439.1"/>
+  </g>
+  <circle cx="512.0" cy="671.7" r="46.3" fill="#ffffff"/>
+</svg>

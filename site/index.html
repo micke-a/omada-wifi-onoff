@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wi-Fi Switch for Omada</title>
+  <meta name="description" content="A free Android app to switch Wi-Fi networks, and internet access for groups of devices, on and off on a TP-Link Omada network. No ads, no tracking.">
+  <link rel="icon" href="icon-512.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="./"><img src="icon-512.png" alt="">Wi-Fi Switch</a>
+        <div class="links">
+          <a href="#screens">Screens</a>
+          <a href="#test">Join the test</a>
+          <a href="privacy.html">Privacy</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <span class="badge">Android · free · no ads, no tracking</span>
+          <h1>Switch Wi-Fi and the kids' internet off, from your phone.</h1>
+          <p class="lead">Wi-Fi Switch for Omada turns the Wi-Fi networks on your TP-Link Omada network on and off, and cuts internet access for groups of devices while the local network keeps working. At home or away.</p>
+          <a class="btn primary" href="#test">Become a tester</a>
+          <a class="btn ghost" href="#screens">See the app</a>
+        </div>
+        <div class="phone"><img src="screens/01-home.png" alt="Home screen with internet switches for device groups and Wi-Fi networks" width="1080" height="1920"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="sub">One tap for the things you'd otherwise dig through the controller for.</p>
+        <div class="features">
+          <div class="card"><div class="ico">🛑</div><h3>Internet off per group</h3><p>Put devices in a group, flip one switch. The app sets up the firewall rule on your Omada gateway; printing, casting and the local network keep working.</p></div>
+          <div class="card"><div class="ico">📶</div><h3>Wi-Fi networks on and off</h3><p>Turn individual SSIDs on and off, such as the guest or kids' network. Each change is confirmed by reading it back from the controller.</p></div>
+          <div class="card"><div class="ico">🏠</div><h3>Home or away</h3><p>Uses your local network at home and the Omada cloud when you're out (controller 6.4 or later), so you can switch things back on from anywhere.</p></div>
+          <div class="card"><div class="ico">📋</div><h3>All your devices</h3><p>Search every device your controller knows, see which groups each one is in, and add or remove it in a couple of taps.</p></div>
+          <div class="card"><div class="ico">⚠️</div><h3>No silent gaps</h3><p>Warns about devices with a random (private) Wi-Fi address or no fixed IP, so a block doesn't quietly miss them.</p></div>
+          <div class="card"><div class="ico">🔒</div><h3>Private by design</h3><p>No account, no analytics, no ads. Your credentials stay on your phone, encrypted, and the app only talks to your own controller.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="wrap">
+        <h2>Screens</h2>
+        <p class="sub">Shown with demo data.</p>
+        <div class="shots">
+          <figure><img src="screens/01-home.png" alt="Home screen" loading="lazy" width="1080" height="1920"><figcaption><b>Home</b>A switch per device group's internet, and one per Wi-Fi network.</figcaption></figure>
+          <figure><img src="screens/02-internet-off-confirm.png" alt="Confirmation before turning internet off" loading="lazy" width="1080" height="1920"><figcaption><b>Turning internet off</b>Says exactly who loses internet before anything changes.</figcaption></figure>
+          <figure><img src="screens/03-wifi-networks.png" alt="Wi-Fi network switches" loading="lazy" width="1080" height="1920"><figcaption><b>Wi-Fi networks</b>Each SSID on its own switch.</figcaption></figure>
+          <figure><img src="screens/04-clients.png" alt="Clients list with group membership chips" loading="lazy" width="1080" height="1920"><figcaption><b>Clients</b>Every known device, its groups, and a "No internet" badge when blocked.</figcaption></figure>
+          <figure><img src="screens/05-groups.png" alt="Groups list" loading="lazy" width="1080" height="1920"><figcaption><b>Groups</b>Your MAC and IP groups, with their internet state.</figcaption></figure>
+          <figure><img src="screens/06-group-detail.png" alt="Group detail" loading="lazy" width="1080" height="1920"><figcaption><b>Group detail</b>Members, warnings and the internet switch in one place.</figcaption></figure>
+          <figure><img src="screens/07-about.png" alt="About screen" loading="lazy" width="1080" height="1920"><figcaption><b>About</b>Controller version, connection route and a copyable error log.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap two">
+        <div class="card">
+          <h3>You'll need</h3>
+          <ul class="ticks">
+            <li>An Omada controller (hardware or software) on version 6.3 or later, with Open API enabled</li>
+            <li>An Open API client credential (Mode: Client, Role: Administrator)</li>
+            <li>For internet blocking: an Omada gateway with firewall (ACL) support, such as an ER605 or TL-R605</li>
+            <li>For use away from home: controller 6.4 or later with Cloud Access</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Good to know</h3>
+          <ul class="ticks">
+            <li>Access points take a minute or so to apply a Wi-Fi change</li>
+            <li>Changes are sent once and read back, never retried behind your back</li>
+            <li>Everything the app sets up is visible in your controller, named "WS-internet" / "WiFiSwitch"</li>
+            <li>Android now; iOS may follow</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="test">
+      <div class="wrap">
+        <div class="callout">
+          <h3>Help get it onto Google Play</h3>
+          <p>Google requires a closed test with at least 12 testers for 14 days before a new app can be published. If you have an Omada network and an Android phone, I'd love your help.</p>
+          <ol class="steps">
+            <li>Email <a href="mailto:mail.micke+omadaapp@gmail.com?subject=Wi-Fi%20Switch%20tester">mail.micke+omadaapp@gmail.com</a> with the Gmail address you use for Google Play.</li>
+            <li>You'll get a link to opt in and install the app from Google Play.</li>
+            <li>Keep it installed for 14 days, and tell me what works and what doesn't. The About screen has a copyable error log.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap row">
+      <span>Wi-Fi Switch for Omada · <a href="privacy.html">Privacy policy</a> · <a href="mailto:mail.micke+omadaapp@gmail.com">Contact</a></span>
+      <span>Not affiliated with or endorsed by TP-Link. Omada and TP-Link are trademarks of TP-Link.</span>
+    </div>
+  </footer>
+</body>
+</html>

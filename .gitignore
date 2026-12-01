@@ -1,0 +1,76 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+
+# Claude Code — keep shared settings.json, ignore everything else
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/memory/
+.claude/plans/
+.claude/todos/
+
+# Local secrets (see .env.example)
+.env
+.env.*
+!.env.example
+
+# Release signing (see android/key.properties.example)
+android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.mobileprovision
+
+# Built packages (release builds are copied outside the repo)
+*.apk
+*.aab
+
+# Screenshot renders (copied to site/ and store/)
+tool/screenshots/out/
+
+# Netlify local state
+site/.netlify/

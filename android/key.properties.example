@@ -1,0 +1,8 @@
+# Copy to android/key.properties (gitignored) and fill in.
+# Create the keystore once with (choose your own passwords, store them in a password manager):
+#   keytool -genkeypair -v -keystore "%USERPROFILE%\keys\omada-wifi-release.jks" -alias omada-wifi -keyalg RSA -keysize 4096 -validity 10000
+# Keep the .jks OUTSIDE the repo and back it up — losing it means you can never update the app.
+storeFile=C:/Users/<you>/keys/omada-wifi-release.jks
+storePassword=<keystore password>
+keyAlias=omada-wifi
+keyPassword=<key password>
